@@ -1,5 +1,6 @@
 import React from 'react';
 import { projectData } from '../data/projectData';
+import Icon from './Icon';
 
 export default function ValueProps() {
   return (
@@ -13,7 +14,7 @@ export default function ValueProps() {
             4 Keunggulan Utama Memilih Aster Tropika
           </h2>
           <p className="text-sm sm:text-base text-on-surface-variant mt-3 max-w-xl">
-            Dirancang spesifik untuk menjawab kebutuhan hunian fungsional, bernilai investasi tinggi, dan lingkungan ramah tumbuh kembang keluarga.
+            Dirancang spesifik untuk menjawab kebutuhan hunian fungsional, lokasi dekat kawasan industri Kabil, dan lingkungan ramah keluarga.
           </p>
         </div>
 
@@ -25,9 +26,7 @@ export default function ValueProps() {
             >
               <div>
                 <div className="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-secondary-fixed group-hover:scale-105 transition-all mb-5">
-                  <span className="material-symbols-outlined text-[30px]">
-                    {item.icon}
-                  </span>
+                  <Icon name={item.icon} className="w-7 h-7" />
                 </div>
                 <h3 className="text-lg font-bold text-primary mb-2">
                   {item.title}
@@ -39,9 +38,7 @@ export default function ValueProps() {
 
               <div className="mt-6 pt-3 flex items-center gap-1.5 text-xs text-secondary font-bold group-hover:translate-x-1 transition-transform border-t border-surface-container">
                 <span>{item.badge}</span>
-                <span className="material-symbols-outlined text-[16px]">
-                  arrow_forward
-                </span>
+                <Icon name="arrow_forward" className="w-4 h-4" />
               </div>
             </div>
           ))}

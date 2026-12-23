@@ -1,5 +1,5 @@
 import React from 'react';
-import { projectData } from '../data/projectData';
+import Icon from './Icon';
 
 export default function Facilities() {
   return (
@@ -11,10 +11,10 @@ export default function Facilities() {
             Fasilitas Kawasan
           </span>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-primary tracking-tight mt-1">
-            Kenyamanan & Ketenangan Komunitas Eksklusif
+            Kenyamanan & Ketenangan Lingkungan Keluarga
           </h2>
           <p className="text-sm sm:text-base text-on-surface-variant mt-2">
-            Nikmati hidup berkualitas bersama keluarga dengan sarana terpadu yang dirancang untuk keamanan, kesehatan, dan interaksi sosial yang harmonis.
+            Sarana lingkungan terpadu yang dirancang untuk keamanan, kenyamanan, dan aktivitas harian penghuni di Kabil, Batam.
           </p>
         </div>
 
@@ -24,8 +24,12 @@ export default function Facilities() {
           <div className="lg:col-span-7 bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm card-lift-hover flex flex-col justify-between group border border-outline-variant/30">
             <div className="relative aspect-[16/10] w-full overflow-hidden bg-primary-container">
               <img
-                src="/images/one-gate.webp"
-                alt="One Gate System Aster Tropika Kabil Batam"
+                src="/images/one-gate-md.webp"
+                alt="One Gate System dan Pos Jaga Aster Tropika Kabil Batam"
+                width="768"
+                height="429"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
               />
               <div className="absolute top-4 left-4 bg-primary/90 text-secondary-fixed px-3.5 py-1.5 rounded-xl text-xs font-bold tracking-wide shadow-md backdrop-blur-md">
@@ -34,13 +38,13 @@ export default function Facilities() {
             </div>
             <div className="p-6 sm:p-8">
               <div className="flex items-center gap-2.5 text-secondary mb-2">
-                <span className="material-symbols-outlined text-[24px]">vpn_key</span>
+                <Icon name="vpn_key" className="w-6 h-6 shrink-0" />
                 <h3 className="text-xl sm:text-2xl font-bold text-primary">
                   One Gate System & Pos Jaga
                 </h3>
               </div>
               <p className="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                Akses pintu masuk tunggal yang dikontrol penuh oleh personel keamanan profesional dan barrier gate otomatis. Menjamin ketenangan anak-anak saat bermain di lingkungan perumahan serta privasi setiap keluarga penghuni.
+                Akses pintu masuk tunggal yang dikontrol oleh personel keamanan dan barrier gate untuk menjaga ketertiban lingkungan serta kenyamanan anak-anak dan keluarga penghuni.
               </p>
             </div>
           </div>
@@ -51,8 +55,12 @@ export default function Facilities() {
             <div className="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm card-lift-hover p-6 flex flex-col justify-between group border border-outline-variant/30">
               <div className="aspect-[16/9] rounded-2xl overflow-hidden mb-4 relative bg-primary-container">
                 <img
-                  src="/images/taman.webp"
-                  alt="Taman Tematik dan Jogging Track Aster Tropika Kabil"
+                  src="/images/taman-md.webp"
+                  alt="Taman Tematik dan Ruang Terbuka Hijau Aster Tropika Kabil"
+                  width="768"
+                  height="418"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
                 />
                 <span className="absolute bottom-2.5 right-2.5 px-3 py-1 bg-surface/90 text-primary text-xs font-bold rounded-lg backdrop-blur-md shadow-sm">
@@ -63,34 +71,28 @@ export default function Facilities() {
                 Taman Tematik & Ruang Terbuka Hijau
               </h4>
               <p className="text-xs sm:text-sm text-on-surface-variant">
-                Taman komunal dengan tanaman peneduh tropis dan area duduk santai untuk berolahraga pagi maupun melepas penat sore hari bersama tetangga.
+                Taman komunal dengan tanaman peneduh tropis dan area duduk santai untuk berolahraga pagi maupun melepas penat sore hari.
               </p>
             </div>
 
             {/* Infrastructure Specs Card */}
             <div className="bg-primary-container text-on-primary rounded-3xl p-6 sm:p-7 shadow-sm card-lift-hover border border-secondary-fixed/20">
               <h4 className="text-base sm:text-lg font-bold text-secondary-fixed mb-4 flex items-center gap-2">
-                <span className="material-symbols-outlined text-[22px]">engineering</span>
-                <span>Infrastruktur Berstandar Cipta Group</span>
+                <Icon name="engineering" className="w-[22px] h-[22px] shrink-0" />
+                <span>Infrastruktur Kawasan Cipta Group</span>
               </h4>
               <ul className="space-y-3 text-xs sm:text-sm text-surface-container-high">
                 <li className="flex items-start gap-2.5">
-                  <span className="material-symbols-outlined text-tertiary-fixed text-[18px] shrink-0 mt-0.5">
-                    check_circle
-                  </span>
+                  <Icon name="check_circle" className="w-[18px] h-[18px] text-tertiary-fixed shrink-0 mt-0.5" />
                   <span>Jalan ROW aspal lebar, leluasa untuk papasan 2 mobil</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="material-symbols-outlined text-tertiary-fixed text-[18px] shrink-0 mt-0.5">
-                    check_circle
-                  </span>
-                  <span>Sistem saluran drainase tertutup rapi dan bebas banjir</span>
+                  <Icon name="check_circle" className="w-[18px] h-[18px] text-tertiary-fixed shrink-0 mt-0.5" />
+                  <span>Sistem saluran drainase tertutup rapi</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="material-symbols-outlined text-tertiary-fixed text-[18px] shrink-0 mt-0.5">
-                    check_circle
-                  </span>
-                  <span>Penerangan Jalan Umum (PJU) hemat energi dan terang</span>
+                  <Icon name="check_circle" className="w-[18px] h-[18px] text-tertiary-fixed shrink-0 mt-0.5" />
+                  <span>Penerangan Jalan Umum (PJU) di sepanjang ruas blok</span>
                 </li>
               </ul>
             </div>

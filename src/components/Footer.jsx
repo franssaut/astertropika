@@ -1,5 +1,6 @@
 import React from 'react';
 import { projectData } from '../data/projectData';
+import Icon from './Icon';
 
 export default function Footer() {
   return (
@@ -11,10 +12,12 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center p-1.5 shadow-sm border border-outline-variant/30 shrink-0">
                 <img
-                  src="/images/logo-mark.webp"
+                  src="/images/logo-mark-sm.webp"
                   alt="Logo Aster Tropika"
                   width="32"
                   height="32"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -28,19 +31,18 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-              Hunian modern bernuansa tropis asri di kawasan berkembang Kabil, Batam. Persembahan developer terkemuka Cipta Group untuk gaya hidup keluarga yang berkualitas dan aman.
+              Hunian modern tropis di kawasan Kabil, Kec. Nongsa, Batam. Dikembangkan oleh PT Buana Cipta Propertindo (Cipta Group Batam).
             </p>
-            <div className="pt-1">
-              <span className="inline-block px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold">
-                Cipta Group Batam
-              </span>
+            <div className="pt-1 text-xs text-on-surface-variant">
+              <strong className="text-primary block">Alamat Proyek:</strong>
+              <span>{projectData.projectAddress.full}</span>
             </div>
           </div>
 
           {/* Developer Info */}
           <div className="space-y-3">
             <h4 className="font-bold text-sm sm:text-base text-primary">
-              Pengembang Resmi
+              Pengembang & Kantor
             </h4>
             <div className="space-y-2 text-xs sm:text-sm text-on-surface-variant">
               <p className="font-bold text-on-surface">
@@ -48,45 +50,27 @@ export default function Footer() {
               </p>
               <p className="text-xs">({projectData.developer.group})</p>
               <p className="text-xs leading-relaxed">
-                {projectData.developer.office}
+                Kantor Pengembang: {projectData.developer.office}
               </p>
               <p className="text-xs pt-1 flex items-center gap-1.5 text-primary font-medium">
-                <span className="material-symbols-outlined text-[16px]">domain</span>
+                <Icon name="domain" className="w-4 h-4 shrink-0" />
                 <span>{projectData.developer.reputation}</span>
               </p>
             </div>
           </div>
 
-          {/* Marketing In-House Info */}
+          {/* Marketing Info */}
           <div className="space-y-3">
             <h4 className="font-bold text-sm sm:text-base text-primary">
-              Marketing In-House
+              Pemasaran
             </h4>
             <div className="space-y-2 text-xs sm:text-sm text-on-surface-variant">
               <p className="font-bold text-on-surface">
                 {projectData.marketing.name}
               </p>
               <p className="text-xs">{projectData.marketing.title}</p>
-              {projectData.marketing.facebook && (
-                <div className="flex items-center gap-2 pt-1">
-                  <svg className="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="12" cy="12" r="12" fill="#1877F2" />
-                    <path d="M15.12 12.72l.46-3h-2.88V7.77c0-.82.4-1.62 1.69-1.62h1.31V3.59s-1.19-.2-2.33-.2c-2.38 0-3.93 1.44-3.93 4.05v2.28H6.8v3h2.64v7.26c.53.08 1.07.13 1.62.13s1.09-.05 1.62-.13v-7.26h2.44z" fill="#ffffff" />
-                  </svg>
-                  <a
-                    href={projectData.marketing.facebook}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-xs font-semibold text-secondary hover:underline"
-                  >
-                    Facebook: frans.sautH
-                  </a>
-                </div>
-              )}
               <div className="flex items-center gap-2">
-                <span className="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">
-                  call
-                </span>
+                <Icon name="call" className="w-[18px] h-[18px] text-on-tertiary-fixed-variant shrink-0" />
                 <a
                   href={`tel:${projectData.marketing.phoneRaw}`}
                   className="font-bold text-primary hover:text-secondary transition-colors"
@@ -95,16 +79,25 @@ export default function Footer() {
                 </a>
               </div>
               <div className="flex items-center gap-2">
-                <span className="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">
-                  chat
-                </span>
+                <Icon name="chat" className="w-[18px] h-[18px] text-on-tertiary-fixed-variant shrink-0" />
                 <a
-                  href={`https://wa.me/${projectData.marketing.phoneRaw}?text=Halo%20Frans,%20info%20brosur%20Aster%20Tropika`}
+                  href={`https://wa.me/${projectData.marketing.phoneRaw}?text=Halo%20Frans,%20info%20Aster%20Tropika%20Kabil`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs font-semibold text-secondary hover:underline"
                 >
                   Chat WhatsApp Direct
+                </a>
+              </div>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 pt-1 text-xs">
+                <a href={projectData.marketing.facebook} target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline font-medium">
+                  Facebook
+                </a>
+                <a href={projectData.marketing.asetInstagram} target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline font-medium">
+                  Instagram
+                </a>
+                <a href={projectData.marketing.asetYoutube} target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline font-medium">
+                  YouTube
                 </a>
               </div>
               <div className="pt-2">
@@ -114,53 +107,63 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs text-secondary hover:text-primary transition-colors font-medium"
                 >
-                  <span className="material-symbols-outlined text-[15px]">pin_drop</span>
-                  <span>Titik Koordinat: {projectData.locationCoordinates.display}</span>
+                  <Icon name="pin_drop" className="w-[15px] h-[15px] shrink-0" />
+                  <span>Koordinat: {projectData.locationCoordinates.display}</span>
                 </a>
               </div>
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* Subpages & Quick Links */}
           <div className="space-y-3">
             <h4 className="font-bold text-sm sm:text-base text-primary">
-              Akses Cepat
+              Halaman & Panduan
             </h4>
             <ul className="space-y-2 text-xs sm:text-sm text-on-surface-variant">
               <li>
-                <a href="#beranda" className="hover:text-primary transition-colors flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-                  Beranda
+                <a href="/tipe-30-60/" className="hover:text-primary transition-colors flex items-center gap-1">
+                  <Icon name="chevron_right" className="w-4 h-4 shrink-0" />
+                  Tipe 30/60 (Rp295 Jt)
                 </a>
               </li>
               <li>
-                <a href="#denah-ruang" className="hover:text-primary transition-colors flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-                  Denah Tata Ruang
+                <a href="/tipe-36-72/" className="hover:text-primary transition-colors flex items-center gap-1">
+                  <Icon name="chevron_right" className="w-4 h-4 shrink-0" />
+                  Tipe 36+/72 (Rp485 Jt)
                 </a>
               </li>
               <li>
-                <a href="#brosur-asli" className="hover:text-primary transition-colors flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-                  Brosur & Dokumen Asli
+                <a href="/simulasi-cash-bertahap/" className="hover:text-primary transition-colors flex items-center gap-1">
+                  <Icon name="chevron_right" className="w-4 h-4 shrink-0" />
+                  Simulasi Cash Bertahap 60x
                 </a>
               </li>
               <li>
-                <a href="#fasilitas" className="hover:text-primary transition-colors flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-                  Fasilitas Kawasan
+                <a href="/lokasi-kabil/" className="hover:text-primary transition-colors flex items-center gap-1">
+                  <Icon name="chevron_right" className="w-4 h-4 shrink-0" />
+                  Lokasi Kabil & Akses Industri
+                </a>
+              </li>
+              <li className="pt-2 border-t border-outline-variant/30">
+                <a
+                  href={projectData.marketing.catalogUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary font-semibold hover:text-secondary transition-colors flex items-start gap-1.5"
+                >
+                  <Icon name="open_in_new" className="w-4 h-4 shrink-0 mt-0.5 text-secondary" />
+                  <span>Lihat listing Aster Tropika di katalog Aset Rumah Batam</span>
                 </a>
               </li>
               <li>
-                <a href="#lokasi" className="hover:text-primary transition-colors flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-                  Lokasi Strategis Kabil
-                </a>
-              </li>
-              <li>
-                <a href="#spesifikasi" className="hover:text-primary transition-colors flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-                  Spesifikasi & Mutu
+                <a
+                  href={projectData.marketing.areaGuideUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary font-semibold hover:text-secondary transition-colors flex items-start gap-1.5"
+                >
+                  <Icon name="open_in_new" className="w-4 h-4 shrink-0 mt-0.5 text-secondary" />
+                  <span>Panduan kawasan Kabil, Batu Aji, dan Sagulung</span>
                 </a>
               </li>
             </ul>
@@ -180,7 +183,7 @@ export default function Footer() {
               www.astertropikakabil.web.id
             </a>
             <span>•</span>
-            <span>Marketing: Frans Rumah Batam</span>
+            <span>Dipasarkan oleh Frans Rumah Batam</span>
           </div>
         </div>
       </div>

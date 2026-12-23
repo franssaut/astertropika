@@ -58,10 +58,10 @@ export default function App() {
         {/* 2. 4 Value Propositions */}
         <ValueProps />
 
-        {/* 3. Official Brochure Showcase (Stitch Screens) */}
+        {/* 3. Galeri Brosur Aster Tropika */}
         <BrochureShowcase onOpenModal={openBrochureModal} />
 
-        {/* 4. Denah Ruang Resmi (Tipe 30/60 & Tipe 36+/72) */}
+        {/* 4. Denah Ruang (Tipe 30/60 & Tipe 36+/72) */}
         <DenahRuangSection
           onOpenImage={openCustomModal}
         />
@@ -81,7 +81,7 @@ export default function App() {
         {/* 9. FAQs Section */}
         <FaqSection />
 
-        {/* 10. Official Consultation & WhatsApp Lead Form */}
+        {/* 10. Consultation & WhatsApp Lead Form */}
         <ContactForm />
       </main>
 

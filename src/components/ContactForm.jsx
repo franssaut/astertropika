@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { projectData } from '../data/projectData';
+import Icon from './Icon';
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
     name: '',
     unit: 'Tipe 30/60',
-    intent: 'Jadwal Survei Lokasi ke Kabil',
+    intent: 'Simulasi Cash Bertahap 60x Bunga 0% (Cukup KTP)',
     notes: ''
   });
 
@@ -40,8 +41,8 @@ export default function ContactForm() {
             {/* Marketing Consultant Bio & Direct Contact */}
             <div className="lg:col-span-5 space-y-6 border-b lg:border-b-0 lg:border-r border-surface-container pb-8 lg:pb-0 lg:pr-8">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold">
-                <span className="material-symbols-outlined text-[16px]">verified_user</span>
-                Marketing In-House Resmi
+                <Icon name="verified_user" className="w-4 h-4 shrink-0" />
+                Konsultan Properti
               </div>
 
               <div className="space-y-1">
@@ -49,7 +50,7 @@ export default function ContactForm() {
                   {projectData.marketing.name}
                 </h3>
                 <p className="text-sm font-bold text-secondary">
-                  {projectData.marketing.title} • Cipta Group
+                  {projectData.marketing.title} • Batam
                 </p>
               </div>
 
@@ -62,14 +63,14 @@ export default function ContactForm() {
                 {projectData.marketing.facebook && (
                   <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-surface-container-low card-lift-hover border border-[#1877F2]/20">
                     <div className="w-10 h-10 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shrink-0 shadow-sm">
-                      <svg className="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <svg className="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="12" cy="12" r="12" fill="#1877F2" />
                         <path d="M15.12 12.72l.46-3h-2.88V7.77c0-.82.4-1.62 1.69-1.62h1.31V3.59s-1.19-.2-2.33-.2c-2.38 0-3.93 1.44-3.93 4.05v2.28H6.8v3h2.64v7.26c.53.08 1.07.13 1.62.13s1.09-.05 1.62-.13v-7.26h2.44z" fill="#ffffff" />
                       </svg>
                     </div>
                     <div className="flex-1">
                       <span className="text-[11px] text-on-surface-variant block">
-                        Facebook Profil Resmi
+                        Facebook Profil
                       </span>
                       <a
                         href={projectData.marketing.facebook}
@@ -78,7 +79,7 @@ export default function ContactForm() {
                         className="text-xs sm:text-sm font-bold text-primary hover:text-secondary transition-colors inline-flex items-center gap-1"
                       >
                         <span>facebook.com/frans.sautH</span>
-                        <span className="material-symbols-outlined text-[14px]">open_in_new</span>
+                        <Icon name="open_in_new" className="w-3.5 h-3.5" />
                       </a>
                     </div>
                   </div>
@@ -86,7 +87,7 @@ export default function ContactForm() {
 
                 <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-surface-container-low card-lift-hover">
                   <div className="w-10 h-10 rounded-xl bg-tertiary-container text-on-tertiary flex items-center justify-center shrink-0">
-                    <span className="material-symbols-outlined text-[20px]">phone_in_talk</span>
+                    <Icon name="phone_in_talk" className="w-5 h-5" />
                   </div>
                   <div>
                     <span className="text-[11px] text-on-surface-variant block">
@@ -102,8 +103,22 @@ export default function ContactForm() {
                 </div>
 
                 <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-surface-container-low card-lift-hover">
+                  <div className="w-10 h-10 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center shrink-0">
+                    <Icon name="pin_drop" className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <span className="text-[11px] text-on-surface-variant block">
+                      Lokasi Proyek
+                    </span>
+                    <p className="text-xs sm:text-sm font-bold text-primary">
+                      {projectData.projectAddress.full}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-surface-container-low card-lift-hover">
                   <div className="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center shrink-0">
-                    <span className="material-symbols-outlined text-[20px]">store</span>
+                    <Icon name="store" className="w-5 h-5" />
                   </div>
                   <div>
                     <span className="text-[11px] text-on-surface-variant block">
@@ -120,7 +135,7 @@ export default function ContactForm() {
               </div>
 
               <div className="pt-2 text-xs text-on-surface-variant">
-                <span>Developer Phone: {projectData.developer.phone} • Fax: {projectData.developer.fax}</span>
+                <span>Telepon Kantor Pengembang: {projectData.developer.phone} • Fax: {projectData.developer.fax}</span>
               </div>
             </div>
 
@@ -131,7 +146,7 @@ export default function ContactForm() {
                   Layanan Respons Cepat
                 </span>
                 <h4 className="text-xl sm:text-2xl font-bold text-primary mt-1">
-                  Jadwalkan Survei Lokasi & Pricelist
+                  Jadwalkan Survei Lokasi & Cek Unit Tersedia
                 </h4>
                 <p className="text-xs sm:text-sm text-on-surface-variant mt-1">
                   Isi formulir singkat di bawah untuk langsung terhubung ke WhatsApp Frans dengan pesan terformat rapi.
@@ -168,8 +183,8 @@ export default function ContactForm() {
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-primary text-xs sm:text-sm border border-outline-variant/30"
                     >
-                      <option value="Tipe 30/60">Tipe 30/60 (Standar Tropis)</option>
-                      <option value="Tipe 36+/72">Tipe 36+/72 (Ekstra Luas Granit)</option>
+                      <option value="Tipe 30/60">Tipe 30/60 (Rp295 Jt • Cicilan Rp4.883.333/bln)</option>
+                      <option value="Tipe 36+/72">Tipe 36+/72 (Rp485 Jt • Cicilan Rp8.033.333/bln)</option>
                       <option value="Belum Pasti (Ingin Konsultasi Dahulu)">
                         Belum Pasti (Konsultasi Dulu)
                       </option>
@@ -189,20 +204,20 @@ export default function ContactForm() {
                     onChange={handleChange}
                     className="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-primary text-xs sm:text-sm border border-outline-variant/30"
                   >
-                    <option value="Promo Cash Bertahap 60x Tanpa Bunga (Syarat KTP)">
-                      Promo Cash Bertahap 60x Tanpa Bunga (Syarat KTP Saja)
+                    <option value="Simulasi Cash Bertahap 60x Bunga 0% (Cukup KTP)">
+                      Simulasi Cash Bertahap 60x Bunga 0% (Syarat Cukup KTP)
                     </option>
                     <option value="Jadwal Survei Lokasi ke Kabil">
                       Jadwal Survei Lokasi ke Kabil
                     </option>
-                    <option value="Minta Brosur & Pricelist Resmi">
-                      Minta Brosur & Pricelist Resmi
+                    <option value="Minta Brosur & Pricelist">
+                      Minta Brosur & Pricelist
                     </option>
-                    <option value="Cek Unit Tersedia & Blok Terfavorit">
-                      Cek Ketersediaan Unit & Blok Terfavorit
+                    <option value="Cek Ketersediaan Blok & Dokumen Legalitas / UWTO">
+                      Cek Ketersediaan Blok & Dokumen Legalitas / UWTO
                     </option>
-                    <option value="Konsultasi Promo & Skema Pembayaran">
-                      Konsultasi Promo & Skema Pembayaran
+                    <option value="Tanya Opsi Pembayaran Cash Keras">
+                      Tanya Opsi Pembayaran Cash Keras
                     </option>
                   </select>
                 </div>
@@ -227,18 +242,14 @@ export default function ContactForm() {
                     type="submit"
                     className="shimmer-btn w-full inline-flex items-center justify-center gap-2 bg-tertiary-container hover:bg-on-tertiary-container text-on-tertiary font-bold text-xs sm:text-sm py-4 px-6 rounded-xl shadow-md transition-all duration-300 transform hover:-translate-y-0.5"
                   >
-                    <span className="material-symbols-outlined text-[20px] text-tertiary-fixed">
-                      send
-                    </span>
+                    <Icon name="send" className="w-5 h-5 text-tertiary-fixed" />
                     <span>Kirim Pesan ke WhatsApp Frans ({projectData.marketing.phone})</span>
                   </button>
                 </div>
 
                 <div className="flex items-center justify-center gap-2 text-xs text-on-surface-variant text-center pt-1">
-                  <span className="material-symbols-outlined text-[16px] text-on-tertiary-container">
-                    lock
-                  </span>
-                  <span>Data privasi Anda aman. Layanan konsultasi properti 100% gratis tanpa biaya.</span>
+                  <Icon name="lock" className="w-4 h-4 text-on-tertiary-container shrink-0" />
+                  <span>Data privasi Anda aman. Konsultasi dan pendampingan survei tanpa biaya.</span>
                 </div>
               </form>
             </div>

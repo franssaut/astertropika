@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { projectData } from '../data/projectData';
+import Icon from './Icon';
 
-export default function Navbar({ onOpenBrochure }) {
+export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -10,8 +11,7 @@ export default function Navbar({ onOpenBrochure }) {
     const handleScroll = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
-          const isScrolled = window.scrollY > 20;
-          setScrolled(isScrolled);
+          setScrolled(window.scrollY > 20);
           ticking = false;
         });
         ticking = true;
@@ -23,9 +23,9 @@ export default function Navbar({ onOpenBrochure }) {
 
   const navLinks = [
     { name: 'Beranda', href: '#beranda' },
-    { name: 'Denah Ruang', href: '#denah-ruang' },
-    { name: 'Cash Bertahap 60x', href: '#cash-bertahap' },
-    { name: 'Brosur Asli', href: '#brosur-asli' },
+    { name: 'Denah & Tipe', href: '#denah-ruang' },
+    { name: 'Simulasi 60x', href: '#cash-bertahap' },
+    { name: 'Galeri', href: '#brosur-asli' },
     { name: 'Fasilitas', href: '#fasilitas' },
     { name: 'Lokasi', href: '#lokasi' },
     { name: 'Spesifikasi', href: '#spesifikasi' },
@@ -45,10 +45,11 @@ export default function Navbar({ onOpenBrochure }) {
         <a href="#beranda" className="flex items-center gap-3 group">
           <div className="w-11 h-11 rounded-xl bg-white flex items-center justify-center p-1.5 shadow-sm border border-outline-variant/30 group-hover:scale-105 transition-transform shrink-0">
             <img
-              src="/images/logo-mark.webp"
+              src="/images/logo-mark-sm.webp"
               alt="Logo Aster Tropika at Kabil"
               width="32"
               height="32"
+              decoding="async"
               className="w-full h-full object-contain"
             />
           </div>
@@ -63,7 +64,7 @@ export default function Navbar({ onOpenBrochure }) {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden xl:flex items-center gap-1.5 lg:gap-2">
+        <nav className="hidden xl:flex items-center gap-1.5 lg:gap-2" aria-label="Navigasi Utama">
           {navLinks.map((link) => (
             <a
               key={link.name}
@@ -82,7 +83,7 @@ export default function Navbar({ onOpenBrochure }) {
             className="hidden md:flex flex-col text-right group"
           >
             <span className="text-[11px] text-on-surface-variant leading-tight">
-              Marketing In-House
+              Konsultan Properti
             </span>
             <span className="text-xs font-bold text-primary group-hover:text-secondary transition-colors">
               {projectData.marketing.phone}
@@ -95,22 +96,20 @@ export default function Navbar({ onOpenBrochure }) {
             rel="noopener noreferrer"
             className="shimmer-btn inline-flex items-center gap-1.5 bg-primary text-on-primary hover:bg-primary-container px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow-sm text-xs font-semibold transition-all transform hover:-translate-y-0.5"
           >
-            <span className="material-symbols-outlined text-[18px] text-tertiary-fixed">
-              chat
-            </span>
+            <Icon name="chat" className="w-[18px] h-[18px] text-tertiary-fixed" />
             <span className="hidden sm:inline">Hubungi Frans</span>
             <span className="sm:hidden">WhatsApp</span>
           </a>
 
           {/* Mobile Menu Toggle Button */}
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle Menu"
+            aria-expanded={mobileMenuOpen}
             className="xl:hidden w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors"
           >
-            <span className="material-symbols-outlined text-[24px]">
-              {mobileMenuOpen ? 'close' : 'menu'}
-            </span>
+            <Icon name={mobileMenuOpen ? 'close' : 'menu'} className="w-6 h-6" />
           </button>
         </div>
       </div>
@@ -118,7 +117,7 @@ export default function Navbar({ onOpenBrochure }) {
       {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
         <div className="xl:hidden bg-surface-container-lowest/95 backdrop-blur-2xl border-t border-outline-variant/30 px-6 py-5 shadow-2xl transition-all">
-          <nav className="flex flex-col gap-2">
+          <nav className="flex flex-col gap-2" aria-label="Navigasi Mobile">
             {navLinks.map((link) => (
               <a
                 key={link.name}
@@ -127,17 +126,24 @@ export default function Navbar({ onOpenBrochure }) {
                 className="text-sm font-semibold text-on-surface hover:text-secondary hover:bg-surface-container px-3 py-2.5 rounded-xl transition-colors flex items-center justify-between"
               >
                 <span>{link.name}</span>
-                <span className="material-symbols-outlined text-[18px] text-outline-variant">
-                  chevron_right
-                </span>
+                <Icon name="chevron_right" className="w-[18px] h-[18px] text-outline-variant" />
               </a>
             ))}
+            <div className="pt-2 mt-1 border-t border-surface-container grid grid-cols-2 gap-2">
+              {projectData.subpages.map((page) => (
+                <a
+                  key={page.href}
+                  href={page.href}
+                  className="text-xs font-semibold text-primary bg-surface-container-low hover:bg-surface-container px-3 py-2 rounded-lg transition-colors"
+                >
+                  {page.title}
+                </a>
+              ))}
+            </div>
             <div className="pt-3 mt-2 border-t border-surface-container flex flex-col gap-2">
               <div className="text-xs text-on-surface-variant flex items-center gap-2">
-                <span className="material-symbols-outlined text-[16px] text-secondary">
-                  support_agent
-                </span>
-                <span>Konsultan: <strong>{projectData.marketing.name}</strong> ({projectData.marketing.phone})</span>
+                <Icon name="support_agent" className="w-4 h-4 text-secondary shrink-0" />
+                <span>Konsultan Properti: <strong>{projectData.marketing.name}</strong> ({projectData.marketing.phone})</span>
               </div>
               <a
                 href={`https://wa.me/${projectData.marketing.phoneRaw}?text=Halo%20Frans,%20saya%20ingin%20jadwalkan%20survei%20Aster%20Tropika%20Kabil`}
@@ -146,9 +152,7 @@ export default function Navbar({ onOpenBrochure }) {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full text-center py-3 bg-tertiary-container text-on-tertiary rounded-xl font-semibold text-xs flex items-center justify-center gap-2"
               >
-                <span className="material-symbols-outlined text-[18px] text-tertiary-fixed">
-                  chat
-                </span>
+                <Icon name="chat" className="w-[18px] h-[18px] text-tertiary-fixed" />
                 <span>Chat Langsung WhatsApp</span>
               </a>
             </div>

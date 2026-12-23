@@ -3,48 +3,72 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.astertropikakabil.web.id/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://www.astertropikakabil.web.id/images/og-image.webp</image:loc>
-      <image:title>Perumahan Aster Tropika at Kabil Batam Cipta Group</image:title>
-      <image:caption>Brosur Resmi dan Promo Cash Bertahap 60x Tanpa Bunga Aster Tropika Kabil</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/konsep-hunian-tropis.webp</image:loc>
-      <image:title>Konsep Desain Rumah Tropis Modern Aster Tropika</image:title>
-      <image:caption>Fasad Rumah Mewah Desain Tropis Aster Tropika Kabil Batam</image:caption>
+      <image:title>Fasad Tipe 30/60 Aster Tropika Kabil Batam</image:title>
+      <image:caption>Hunian modern tropis Aster Tropika at Kabil Batam cash bertahap 60x bunga 0%</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/siteplan-resmi.webp</image:loc>
-      <image:title>Siteplan Resmi Aster Tropika at Kabil</image:title>
-      <image:caption>Masterplan Tata Ruang Kavling dan Fasilitas Perumahan Aster Tropika</image:caption>
+      <image:title>Siteplan Kawasan Aster Tropika at Kabil</image:title>
+      <image:caption>Masterplan tata ruang kavling dan fasilitas perumahan Aster Tropika Kabil</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/denah-tipe-30.webp</image:loc>
-      <image:title>Denah Ruang Tipe 30/60 Aster Tropika</image:title>
-      <image:caption>Denah Arsitektur Tipe 30/60 Rp 295 Juta</image:caption>
+      <image:title>Denah Ruang Tipe 30/60 Aster Tropika Kabil</image:title>
+      <image:caption>Denah Tipe 30/60 harga Rp295.000.000 booking Rp2.000.000 cicilan 60x Rp4.883.333/bulan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/denah-tipe-36.webp</image:loc>
-      <image:title>Denah Ruang Tipe 36+/72 Aster Tropika</image:title>
-      <image:caption>Denah Arsitektur Tipe 36+/72 Sudah Ada Dapurnya Rp 485 Juta</image:caption>
+      <image:title>Denah Ruang Tipe 36+/72 Aster Tropika Kabil</image:title>
+      <image:caption>Denah Tipe 36+/72 sudah ada dapur harga Rp485.000.000 booking Rp3.000.000 cicilan 60x Rp8.033.333/bulan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/spesifikasi-dan-mutu.webp</image:loc>
       <image:title>Spesifikasi dan Mutu Bangunan Aster Tropika</image:title>
-      <image:caption>Standar Material SNI dan Mutu Konstruksi Cipta Group Batam</image:caption>
+      <image:caption>Spesifikasi material konstruksi perumahan Aster Tropika at Kabil</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.astertropikakabil.web.id/tipe-30-60/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/tipe-30-fasad.webp</image:loc>
-      <image:title>Fasad Rumah Tipe 30/60 Aster Tropika Kabil</image:title>
-      <image:caption>Tampilan Depan Unit Tipe 30/60 Modern Tropis Aster Tropika Batam</image:caption>
+      <image:title>Fasad Tipe 30/60 Aster Tropika Kabil</image:title>
+      <image:caption>Fasad depan rumah Tipe 30/60 Aster Tropika Kabil harga Rp295.000.000</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.astertropikakabil.web.id/tipe-36-72/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://www.astertropikakabil.web.id/images/tipe-36-fasad.webp</image:loc>
-      <image:title>Fasad Rumah Tipe 36+/72 Aster Tropika Kabil</image:title>
-      <image:caption>Tampilan Depan Unit Tipe 36+/72 Lengkap dengan Dapur Aster Tropika Batam</image:caption>
+      <image:title>Fasad Tipe 36+/72 Aster Tropika Kabil</image:title>
+      <image:caption>Fasad depan rumah Tipe 36+/72 sudah ada dapur harga Rp485.000.000</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.astertropikakabil.web.id/simulasi-cash-bertahap/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.astertropikakabil.web.id/lokasi-kabil/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.astertropikakabil.web.id/images/peta-lokasi.webp</image:loc>
+      <image:title>Peta Lokasi Aster Tropika Kabil Nongsa Batam</image:title>
+      <image:caption>Lokasi strategis dekat kawasan industri Kabil, Pelabuhan Punggur, dan Bandara Hang Nadim</image:caption>
     </image:image>
   </url>
 </urlset>

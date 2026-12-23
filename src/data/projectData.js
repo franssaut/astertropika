@@ -1,26 +1,43 @@
 export const projectData = {
   title: "Aster Tropika at Kabil",
-  tagline: "Rumah Ideal Untuk Keluarga Modern Tropis",
+  tagline: "Hunian Modern Tropis di Kabil, Batam",
   website: "https://www.astertropikakabil.web.id",
   logo: "/images/logo.webp",
-  logoMark: "/images/logo-mark.webp",
+  logoMark: "/images/logo-mark-sm.webp",
   logoMarkWhite: "/images/logo-mark-white.webp",
   developer: {
     name: "PT Buana Cipta Propertindo",
     group: "Cipta Group Batam",
-    reputation: "Developer Terpercaya & Berpengalaman di Kota Batam",
-    office: "Jl. Permata Putri Komp. Ruko Griya No 1-5, Batu Aji - Batam",
+    reputation: "Pengembang berpengalaman di Kota Batam",
+    office: "Jl. Permata Putri Komp. Ruko Griya No 1-5, Batu Aji - Batam 29424",
+    officeStreet: "Jl. Permata Putri Komp. Ruko Griya No 1-5, Batu Aji",
+    officePostalCode: "29424",
     phone: "(0778) 332 363",
     fax: "(0778) 332 347"
   },
+  projectAddress: {
+    street: "Jl. Hang Kabil, Kabil",
+    district: "Kec. Nongsa",
+    city: "Batam",
+    province: "Kepulauan Riau",
+    postalCode: "29467",
+    full: "Jl. Hang Kabil, Kabil, Kec. Nongsa, Kota Batam, Kepulauan Riau 29467"
+  },
   marketing: {
     name: "Frans Rumah Batam",
-    title: "Senior Property Consultant",
+    title: "Konsultan Properti",
     phone: "0823-9105-9216",
     phoneRaw: "6282391059216",
+    email: "franssaut@gmail.com",
     facebook: "https://www.facebook.com/frans.sautH",
-    status: "Marketing In-House Resmi Cipta Group",
-    notes: "Siap mendampingi survei lokasi, skema cash bertahap 60x tanpa bunga (cukup KTP), dan pemilihan unit terbaik."
+    asetRumahBatam: "https://asetrumahbatam.web.id/",
+    asetFacebook: "https://www.facebook.com/asetrumahbatam",
+    asetInstagram: "https://www.instagram.com/asetrumahbatam/",
+    asetYoutube: "https://www.youtube.com/@AsetRumahBatam",
+    catalogUrl: "https://asetrumahbatam.web.id/properti/aster-tropik-9d330",
+    areaGuideUrl: "https://asetrumahbatam.web.id/blog/panduan-kawasan-batam-kabil-vs-batu-aji-vs-sagulung",
+    status: "Dipasarkan oleh Frans Rumah Batam, konsultan properti",
+    notes: "Siap mendampingi survei lokasi ke Kabil, penjelasan skema cash bertahap 60x bunga 0% (syarat cukup KTP), dan pemilihan blok unit tersedia."
   },
   locationCoordinates: {
     lat: 1.082523,
@@ -30,31 +47,67 @@ export const projectData = {
     directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=1.082523,104.117170",
     embedUrl: "https://maps.google.com/maps?q=1.082523,104.117170&hl=id&z=16&output=embed"
   },
+  paymentSimulation: [
+    {
+      id: "tipe-30-60",
+      type: "Tipe 30/60",
+      spec: "LB 30 m² / LT 60 m² (6x10 m)",
+      price: 295000000,
+      priceFormatted: "Rp295.000.000",
+      booking: 2000000,
+      bookingFormatted: "Rp2.000.000",
+      remaining: 293000000,
+      remainingFormatted: "Rp293.000.000",
+      tenor: "60x (5 Tahun)",
+      monthly: 4883333,
+      monthlyFormatted: "Rp4.883.333/bulan",
+      interest: "0%",
+      requirement: "Cukup KTP",
+      pageUrl: "/tipe-30-60/"
+    },
+    {
+      id: "tipe-36-72",
+      type: "Tipe 36+/72",
+      spec: "LB 36+ m² / LT 72 m² (Sudah Ada Dapur)",
+      price: 485000000,
+      priceFormatted: "Rp485.000.000",
+      booking: 3000000,
+      bookingFormatted: "Rp3.000.000",
+      remaining: 482000000,
+      remainingFormatted: "Rp482.000.000",
+      tenor: "60x (5 Tahun)",
+      monthly: 8033333,
+      monthlyFormatted: "Rp8.033.333/bulan",
+      interest: "0%",
+      requirement: "Cukup KTP",
+      pageUrl: "/tipe-36-72/"
+    }
+  ],
   paymentPromo: {
-    title: "Cash Bertahap s/d 60x Tanpa Bunga",
-    subtitle: "Punya Rumah di Kabil Tanpa Proses Bank yang Ribet? Bisa Banget!",
-    badge: "Promo Unggulan Developer",
-    terms: "Syarat Berkas Cukup KTP Saja • Tanpa BI Checking",
+    title: "Cash Bertahap 60x Bunga 0%",
+    subtitle: "Simulasi Transparan Langsung ke Pengembang Tanpa Proses Bank",
+    badge: "Skema Cash Bertahap 60x",
+    terms: "Syarat Cukup KTP • Tanpa Proses Bank & Tanpa BI Checking",
     benefits: [
       {
         icon: "calendar_month",
-        title: "Cicilan s/d 60 Bulan",
-        desc: "Cicilan langsung ke pengembang PT Buana Cipta Propertindo tanpa perantara."
+        title: "Cicilan 60 Bulan",
+        desc: "Angsuran langsung ke pengembang PT Buana Cipta Propertindo selama 60 bulan (5 tahun)."
       },
       {
         icon: "percent",
-        title: "0% Bunga (Tanpa Bunga)",
-        desc: "Bebas bunga kredit, tanpa biaya provisi, dan tanpa biaya appraisal bank."
+        title: "Bunga 0% (Tanpa Bunga)",
+        desc: "Sisa harga setelah booking dibagi rata 60x tanpa bunga kredit maupun biaya appraisal bank."
       },
       {
         icon: "assignment_turned_in",
-        title: "Proses Cepat & Tanpa Ribet",
-        desc: "Pasti disetujui tanpa risiko penolakan bank atau proses wawancara berbelit."
+        title: "Tanpa Proses Bank",
+        desc: "Pengajuan langsung ke pengembang tanpa wawancara bank dan tanpa BI checking / SLIK OJK."
       },
       {
         icon: "badge",
-        title: "Syarat Berkas KTP Saja",
-        desc: "Cukup lampirkan KTP saja, tanpa perlu slip gaji atau rekening koran berbelit."
+        title: "Syarat Cukup KTP",
+        desc: "Pendaftaran awal cukup melampirkan KTP, tanpa slip gaji maupun rekening koran."
       }
     ]
   },
@@ -69,68 +122,73 @@ export const projectData = {
     {
       id: "modern-tropis",
       title: "Modern Tropis",
-      badge: "Sejuk & Lapang",
+      badge: "Sejuk & Fungsional",
       icon: "nature_people",
-      description: "Fasad geometris elegan berpadu ruang terbuka hijau, sirkulasi udara optimal, serta tata letak ruangan maksimal yang sejuk sepanjang hari."
+      description: "Fasad geometris rapi berpadu ruang terbuka hijau, sirkulasi udara optimal, serta tata letak ruangan fungsional yang nyaman untuk keluarga."
     },
     {
       id: "one-gate",
       title: "One Gate System",
-      badge: "Privasi & Aman",
+      badge: "Akses Terkontrol",
       icon: "shield",
-      description: "Sistem akses terpadu dengan gerbang otomatis dan pengawasan pos sekuriti 24 jam untuk menjamin keamanan dan ketenangan tinggal keluarga."
+      description: "Akses pintu masuk tunggal dengan pos sekuriti 24 jam untuk menjaga ketertiban dan kenyamanan lingkungan perumahan."
     },
     {
       id: "koneksi-strategis",
       title: "Koneksi Strategis",
       badge: "Mobilitas Cepat",
       icon: "hub",
-      description: "Hanya beberapa menit ke Kawasan Industri Kabil, Pelabuhan Ferry Telaga Punggur, serta Bandara Internasional Hang Nadim Batam."
+      description: "Dekat ke Kawasan Industri Kabil & Tunas Prima, Pelabuhan Ferry Telaga Punggur, serta Bandara Internasional Hang Nadim Batam."
     },
     {
-      id: "investasi-tinggi",
-      title: "Nilai Investasi Tinggi",
-      badge: "Prospek Cerah",
+      id: "prospek-kawasan",
+      title: "Prospek Kawasan Kabil",
+      badge: "Koridor Timur Batam",
       icon: "trending_up",
-      description: "Berada tepat di koridor rencana pendaratan Jembatan Batam-Bintan dan ekspansi industri timur Batam, menjanjikan kenaikan capital gain signifikan."
+      description: "Berada di area pertumbuhan timur Batam dekat kawasan industri serta rencana koridor Jembatan Batam–Bintan."
     }
   ],
   units: [
     {
       id: "tipe-30-60",
       code: "TIPE 30/60",
-      name: "Tipe 30/60 Standar Mewah",
-      subtitle: "Solusi hunian pertama terbaik untuk pasangan muda dan keluarga dinamis.",
+      name: "Tipe 30/60 Modern Tropis",
+      subtitle: "Hunian modern tropis praktis untuk pasangan muda dan keluarga.",
       category: "Unit Terfavorit",
       badgeColor: "bg-tertiary-container text-tertiary-fixed",
       priceEstimated: 295000000,
-      priceFormatted: "Rp 295.000.000",
-      dpEstimated: "Rp 28.500.000 (10%)",
-      installmentEstimated: "Rp 2.098.000 / bln (15 Thn)",
+      priceFormatted: "Rp295.000.000",
+      bookingFormatted: "Rp2.000.000",
+      remainingFormatted: "Rp293.000.000",
+      installmentFormatted: "Rp4.883.333/bulan",
+      installmentNote: "Cash Bertahap 60x Bunga 0% • Cukup KTP",
       lb: 30,
       lt: 60,
-      dimension: "6 x 10 m (6000 x 10000 mm)",
+      dimension: "6 x 10 m",
       carport: 1,
       bedrooms: 2,
       bathrooms: 1,
       hasKitchen: false,
       image: "/images/tipe-30.webp",
-      floorPlanImage: "/images/denah-tipe-30-poster.webp",
+      mdImage: "/images/tipe-30-md.webp",
+      floorPlanImage: "/images/denah-tipe-30.webp",
+      floorPlanMdImage: "/images/denah-tipe-30-md.webp",
       posterImage: "/images/denah-tipe-30-poster.webp",
+      pageUrl: "/tipe-30-60/",
       keySpecs: [
-        { label: "Pondasi", val: "Beton Bertulang SNI" },
+        { label: "Pondasi", val: "Beton Bertulang" },
         { label: "Lantai", val: "Keramik 30x30 cm" },
-        { label: "Kusen", val: "Aluminium Presisi" },
+        { label: "Kusen", val: "Aluminium" },
         { label: "Dinding", val: "Batako Press" },
         { label: "Sisa Lahan", val: "Taman Belakang" },
         { label: "Listrik & Air", val: "PLN & SPAM" }
       ],
       features: [
-        "2 Kamar Tidur Nyaman dengan sirkulasi jendela",
+        "2 Kamar Tidur dengan ventilasi jendela alami",
         "1 Carport Pribadi Mobil",
-        "1 Kamar Mandi / Toilet higienis",
+        "1 Kamar Mandi / Toilet",
         "Ruang Tamu & Ruang Keluarga Terintegrasi",
-        "Taman Depan Asri & Taman Belakang"
+        "Taman Depan & sisa lahan belakang"
       ]
     },
     {
@@ -141,9 +199,11 @@ export const projectData = {
       category: "Sudah Ada Dapur",
       badgeColor: "bg-secondary-container text-on-secondary-container",
       priceEstimated: 485000000,
-      priceFormatted: "Rp 485.000.000",
-      dpEstimated: "Rp 36.000.000 (10%)",
-      installmentEstimated: "Rp 2.650.000 / bln (15 Thn)",
+      priceFormatted: "Rp485.000.000",
+      bookingFormatted: "Rp3.000.000",
+      remainingFormatted: "Rp482.000.000",
+      installmentFormatted: "Rp8.033.333/bulan",
+      installmentNote: "Cash Bertahap 60x Bunga 0% • Cukup KTP",
       lb: 36,
       lt: 72,
       dimension: "Tipe 36+/72",
@@ -152,110 +212,123 @@ export const projectData = {
       bathrooms: 1,
       hasKitchen: true,
       image: "/images/tipe-36.webp",
-      floorPlanImage: "/images/denah-tipe-36-poster.webp",
+      mdImage: "/images/tipe-36-md.webp",
+      floorPlanImage: "/images/denah-tipe-36.webp",
+      floorPlanMdImage: "/images/denah-tipe-36-md.webp",
       posterImage: "/images/denah-tipe-36-poster.webp",
+      pageUrl: "/tipe-36-72/",
       keySpecs: [
-        { label: "Pondasi", val: "Beton Bertulang SNI" },
+        { label: "Pondasi", val: "Beton Bertulang" },
         { label: "Dapur", val: "Sudah Ada Dapurnya" },
-        { label: "Lantai", val: "Granit HT 60x60 cm Mewah" },
-        { label: "Plafon", val: "Gypsum Rangka Furing" },
-        { label: "Sisa Lahan", val: "Taman Belakang Terbuka" },
+        { label: "Lantai", val: "Keramik HT 60x60 cm" },
+        { label: "Plafon", val: "Gypsum" },
+        { label: "Sisa Lahan", val: "Taman Belakang" },
         { label: "Listrik & Air", val: "PLN & SPAM" }
       ],
       features: [
-        "Sudah Ada Dapurnya di dalam rumah (Siap Pakai)",
-        "2 Kamar Tidur Lebih Luas & Nyaman",
+        "Sudah ada dapur di dalam rumah (siap pakai)",
+        "2 Kamar Tidur lebih lega",
         "1 Carport Pribadi Mobil",
-        "1 Toilet / Kamar Mandi higienis",
-        "Ruang Tamu & Ruang Makan Lapang",
-        "Taman Depan & Taman Belakang Terbuka"
+        "1 Toilet / Kamar Mandi",
+        "Ruang Tamu & Ruang Makan terpisah",
+        "Taman Depan & Taman Belakang"
       ]
     }
   ],
   brochureScreens: [
     {
       id: "screen-1",
-      stitchId: "17490527599292306251",
-      originalName: "WhatsApp Image 2026-10-12 at 22.40.19.jpeg",
-      title: "Fasad & Konsep Arsitektur Utama",
-      subtitle: "Aster Tropika - Rumah Mewah Desain Tropis Modern",
+      title: "Fasad Tipe 30/60 & Konsep Hunian Modern Tropis",
+      subtitle: "Aster Tropika Kabil - Desain Arsitektur Tropis Modern",
+      caption: "Fasad Tipe 30/60 Aster Tropika Kabil",
       category: "Fasad Utama",
       image: "/images/konsep-hunian-tropis.webp",
-      description: "Tampilan visual fasad rumah modern tropis dengan perpaduan aksen batu alam, roster ventilasi, jendela lebar, dan carport beratap rapi."
+      previewImage: "/images/konsep-hunian-tropis-md.webp",
+      thumbImage: "/images/brochure/thumb-1-fasad.webp",
+      downloadName: "fasad-aster-tropika-kabil.webp",
+      description: "Tampilan visual fasad hunian modern tropis dengan aksen batu alam, ventilasi udara, jendela lebar, dan carport beratap rapi."
     },
     {
       id: "screen-2",
-      stitchId: "17490527599292307517",
-      originalName: "media_1792989802728_2ff2ca2f.jpg",
-      title: "Siteplan Resmi Kawasan Aster Tropika",
+      title: "Siteplan Kawasan Aster Tropika Kabil",
       subtitle: "Masterplan Blok & Tata Letak Lingkungan Perumahan",
+      caption: "Siteplan Kawasan Perumahan Aster Tropika Kabil",
       category: "Siteplan",
       image: "/images/siteplan-resmi.webp",
-      description: "Denah siteplan resmi Aster Tropika Kabil dari Cipta Group. Menampilkan zonasi blok unit hunian, jalan utama ROW 20M, jalan lingkungan ROW 7M - 8M, serta area fasilitas perumahan terpadu."
+      previewImage: "/images/siteplan-resmi-md.webp",
+      thumbImage: "/images/brochure/thumb-2-siteplan.webp",
+      downloadName: "siteplan-aster-tropika-kabil.webp",
+      description: "Denah siteplan kawasan Aster Tropika Kabil dari Cipta Group. Menampilkan zonasi blok unit hunian, jalan utama ROW 20M, jalan lingkungan ROW 7M - 8M, serta area fasilitas perumahan."
     },
     {
       id: "screen-3",
-      stitchId: "17490527599292307815",
-      originalName: "WhatsApp Image 2026-10-12 at 22.40.18 (1).jpeg",
-      title: "Denah Ruang & Tata Letak",
-      subtitle: "Denah Tipe 30/60 & Tipe 36+/72",
+      title: "Denah Ruang Tipe 30/60 & Tipe 36+/72",
+      subtitle: "Perbandingan Tata Letak Ruangan & Sisa Lahan",
+      caption: "Denah Ruang Tipe 30/60 dan Tipe 36+/72 Aster Tropika Kabil",
       category: "Denah Ruang",
       image: "/images/brochure/brochure-3-denah-ruang.webp",
-      description: "Gambar teknis denah arsitektur skala proporsional dengan dimensi ruang tamu, kamar tidur utama, kamar tidur anak, kamar mandi, carport, dan taman."
+      previewImage: "/images/brochure/brochure-3-denah-ruang-md.webp",
+      thumbImage: "/images/brochure/thumb-3-denah.webp",
+      downloadName: "denah-ruang-aster-tropika-kabil.webp",
+      description: "Gambar denah arsitektur proporsional dengan pembagian ruang tamu, kamar tidur utama, kamar tidur anak, kamar mandi, carport, dan taman."
     },
     {
       id: "screen-4",
-      stitchId: "17490527599292309081",
-      originalName: "WhatsApp Image 2026-10-12 at 22.40.18.jpeg",
       title: "Spesifikasi Teknis & Mutu Bangunan",
-      subtitle: "Brosur Resmi Spesifikasi & Standar Mutu Cipta Group",
+      subtitle: "Brosur Spesifikasi Material Cipta Group",
+      caption: "Spesifikasi Material Bangunan Aster Tropika Kabil",
       category: "Spesifikasi & Mutu",
       image: "/images/spesifikasi-dan-mutu.webp",
-      description: "Lembar spesifikasi dan mutu resmi bangunan Aster Tropika at Kabil, mencakup pondasi beton bertulang, dinding batako press, atap spandek baja ringan, hingga instalasi listrik PLN dan air SPAM."
+      previewImage: "/images/spesifikasi-dan-mutu-md.webp",
+      thumbImage: "/images/brochure/thumb-4-spesifikasi.webp",
+      downloadName: "spesifikasi-aster-tropika-kabil.webp",
+      description: "Lembar spesifikasi bangunan Aster Tropika at Kabil, mencakup pondasi beton bertulang, dinding batako press, atap spandek baja ringan, hingga instalasi listrik PLN dan air SPAM."
     },
     {
       id: "screen-5",
-      stitchId: "17490527599292306549",
-      originalName: "WhatsApp Image 2026-10-12 at 22.40.20.jpeg",
-      title: "Fasilitas & Keunggulan Lingkungan",
+      title: "Fasilitas & Akses Lingkungan Kabil",
       subtitle: "One Gate System, Taman Hijau, & Sarana Terdekat",
+      caption: "Fasilitas dan Akses Lokasi Aster Tropika Kabil",
       category: "Fasilitas & Akses",
       image: "/images/brochure/brochure-5-fasilitas-akses.webp",
-      description: "Visualisasi fasilitas keamanan gerbang otomatis one gate system, taman komunal asri, serta jarak tempuh ke pusat belanja dan sarana umum."
+      previewImage: "/images/brochure/brochure-5-fasilitas-akses-md.webp",
+      thumbImage: "/images/brochure/thumb-5-fasilitas.webp",
+      downloadName: "fasilitas-akses-aster-tropika-kabil.webp",
+      description: "Visualisasi fasilitas keamanan one gate system, taman komunal, serta jarak tempuh ke pusat belanja, kawasan industri, dan sarana umum di Kabil."
     }
   ],
   facilities: [
     {
       title: "One Gate System & Pos Jaga",
       badge: "Security 24 Jam",
-      image: "/images/one-gate.webp",
+      image: "/images/one-gate-md.webp",
       icon: "vpn_key",
-      description: "Akses pintu masuk tunggal yang dikontrol ketat oleh personel keamanan dan barrier gate. Menjamin ketenangan bagi anak-anak saat bermain di lingkungan perumahan serta privasi setiap keluarga."
+      description: "Akses pintu masuk tunggal yang dikontrol oleh personel keamanan dan barrier gate untuk menjaga ketertiban dan privasi penghuni."
     },
     {
       title: "Taman Tematik & Jogging Track",
       badge: "Area Terbuka Hijau",
-      image: "/images/taman.webp",
+      image: "/images/taman-md.webp",
       icon: "park",
-      description: "Taman komunal dengan tanaman peneduh tropis dan area duduk santai untuk berolahraga pagi maupun melepas penat sore hari bersama tetangga."
+      description: "Taman komunal dengan tanaman peneduh tropis dan area duduk santai untuk berolahraga pagi maupun melepas penat sore hari."
     },
     {
       title: "ROW Jalan Aspal Lebar",
       badge: "Leluasa & Bersih",
       icon: "add_road",
-      description: "Jalan lingkungan lebar yang memudahkan papasan 2 mobil dengan leluasa serta memudahkan manuver kendaraan saat parkir di carport."
+      description: "Jalan lingkungan lebar yang memudahkan papasan 2 mobil dan manuver kendaraan saat parkir di carport."
     },
     {
       title: "Drainase Tertutup Rapi",
-      badge: "Bebas Banjir",
+      badge: "Lingkungan Bersih",
       icon: "water_damage",
-      description: "Sistem saluran pembuangan air hujan tertutup di bawah trotoar jalan untuk menjaga lingkungan perumahan tetap higienis, tidak berbau, dan aman."
+      description: "Sistem saluran air hujan tertutup di sisi jalan untuk menjaga lingkungan perumahan tetap rapi dan nyaman."
     },
     {
       title: "Penerangan Jalan Umum (PJU)",
       badge: "Terang & Aman",
       icon: "lightbulb",
-      description: "Instalasi lampu penerangan jalan modern hemat energi di seluruh ruas blok jalan untuk kenyamanan beraktivitas pada malam hari."
+      description: "Instalasi lampu penerangan jalan di seluruh ruas blok jalan untuk kenyamanan beraktivitas pada malam hari."
     }
   ],
   locations: [
@@ -264,35 +337,35 @@ export const projectData = {
       category: "Kawasan Kerja",
       time: "2 - 5 Menit",
       icon: "factory",
-      description: "Sangat efisien bagi karyawan dan pelaku bisnis yang beraktivitas di Kawasan Industri Kabil, Tunas Prima, dan sekitarnya tanpa khawatir macet."
+      description: "Praktis bagi karyawan dan pelaku bisnis yang beraktivitas di Kawasan Industri Kabil, Tunas Prima, dan sekitarnya."
     },
     {
       title: "Pelabuhan Telaga Punggur",
       category: "Akses Laut",
       time: "10 Menit",
       icon: "directions_boat",
-      description: "Kemudahan perjalanan feri cepat, kapal roro kargo, dan mobilitas antar-pulau di Kepulauan Riau (Tanjungpinang, Dabo, Karimun)."
+      description: "Akses mudah ke feri cepat, kapal roro kargo, dan mobilitas antar-pulau di Kepulauan Riau (Tanjungpinang, Dabo, Karimun)."
     },
     {
       title: "Bandara Internasional Hang Nadim",
       category: "Akses Udara",
       time: "15 Menit",
       icon: "flight_takeoff",
-      description: "Mendukung mobilitas tinggi untuk rute domestik dan internasional dengan akses cepat bebas hambatan melalui Bundaran Punggur."
+      description: "Mendukung mobilitas rute domestik dan internasional melalui jalur cepat Bundaran Punggur."
     },
     {
-      title: "Fasilitas Harian & Pendidikan Lengkap",
+      title: "Fasilitas Harian & Pendidikan",
       category: "Kebutuhan Harian",
       time: "1 - 5 Menit",
       icon: "local_convenience_store",
-      description: "Dekat dengan SMAN 3 Batam, SPBU Kabil, minimarket modern, dan kawasan komersial Era Cipta Square untuk belanja harian."
+      description: "Dekat dengan SMAN 3 Batam, SPBU Kabil, minimarket, dan kawasan komersial Era Cipta Square untuk kebutuhan harian."
     },
     {
-      title: "Landing Point Jembatan Batam – Bintan",
-      category: "Potensi Mega Proyek",
-      time: "Dekat Koridor Utama",
+      title: "Rencana Koridor Jembatan Batam–Bintan",
+      category: "Infrastruktur Kawasan",
+      time: "Koridor Timur Batam",
       icon: "alt_route",
-      description: "Sangat dekat dengan rencana tapak pendaratan Jembatan Batam – Bintan yang akan mendongkrak pesat nilai apresiasi aset properti."
+      description: "Berada di wilayah pengembangan timur Batam dekat rencana titik pendaratan Jembatan Batam–Bintan."
     }
   ],
   specifications: [
@@ -311,26 +384,48 @@ export const projectData = {
     { item: "Listrik", spec: "PLN", icon: "bolt" },
     { item: "Air", spec: "SPAM", icon: "water_drop" }
   ],
+  subpages: [
+    {
+      title: "Tipe 30/60",
+      href: "/tipe-30-60/",
+      desc: "Rp295 Jt • Booking Rp2 Jt • Cicilan Rp4.883.333/bln"
+    },
+    {
+      title: "Tipe 36+/72",
+      href: "/tipe-36-72/",
+      desc: "Rp485 Jt • Booking Rp3 Jt • Cicilan Rp8.033.333/bln"
+    },
+    {
+      title: "Simulasi Cash Bertahap",
+      href: "/simulasi-cash-bertahap/",
+      desc: "Tabel lengkap 60x bunga 0%, cukup KTP"
+    },
+    {
+      title: "Lokasi Kabil",
+      href: "/lokasi-kabil/",
+      desc: "Akses kawasan industri Kabil, Punggur & Bandara"
+    }
+  ],
   faqs: [
     {
+      q: "Berapa booking fee dan cicilan per bulan di Aster Tropika at Kabil?",
+      a: "Tipe 30/60 seharga Rp295.000.000: booking Rp2.000.000, sisa Rp293.000.000, cash bertahap 60x sebesar Rp4.883.333/bulan (bunga 0%, syarat cukup KTP). Tipe 36+/72 (sudah ada dapur) seharga Rp485.000.000: booking Rp3.000.000, sisa Rp482.000.000, cash bertahap 60x sebesar Rp8.033.333/bulan (bunga 0%, syarat cukup KTP)."
+    },
+    {
       q: "Bagaimana sistem pembayaran Cash Bertahap 60x tanpa bunga?",
-      a: "Anda dapat mencicil pembayaran rumah langsung ke pengembang (PT Buana Cipta Propertindo / Cipta Group) hingga 60 kali (5 tahun) dengan bunga 0% (tanpa bunga). Prosesnya sangat mudah, pasti disetujui, dan tanpa ribet proses bank."
+      a: "Anda dapat mencicil pembayaran rumah langsung ke pengembang (PT Buana Cipta Propertindo / Cipta Group) hingga 60 kali (5 tahun) dengan bunga 0%. Pembayaran dilakukan tanpa proses bank, syarat cukup KTP."
     },
     {
       q: "Apa saja syarat berkas untuk mengambil unit dengan Cash Bertahap?",
-      a: "Syarat berkas sangat praktis: cukup fotokopi/foto KTP saja! Anda tidak memerlukan slip gaji, rekening koran 3 bulan, NPWP perusahaan, ataupun pengecekan BI Checking / SLIK OJK."
+      a: "Syarat berkas cukup KTP saja, tanpa slip gaji, rekening koran 3 bulan, NPWP perusahaan, maupun pengecekan BI checking / SLIK OJK."
     },
     {
-      q: "Berapa kisaran harga rumah di Aster Tropika at Kabil?",
-      a: "Harga unit Aster Tropika mulai dari Rp 295.000.000 untuk Tipe 30/60 dan Rp 485.000.000 untuk Tipe 36+/72 (sudah ada dapurnya). Tersedia skema pembayaran Cash Keras dengan diskon spesial maupun Cash Bertahap 60x tanpa bunga."
-    },
-    {
-      q: "Apakah perizinan dan legalitasnya aman?",
-      a: "Sangat aman. Proyek ini dikembangkan secara resmi oleh PT Buana Cipta Propertindo yang merupakan anggota dari Cipta Group, salah satu pengembang terkemuka dan tepercaya di Kota Batam."
+      q: "Bagaimana status lahan, UWTO, dan perizinan Aster Tropika at Kabil?",
+      a: "Status lahan perumahan di Kota Batam umumnya berupa HGB (Hak Guna Bangunan) di atas HPL BP Batam, dengan ketentuan UWTO (Uang Wajib Tahunan Otorita) yang berlaku sesuai aturan BP Batam. Proyek Aster Tropika at Kabil dikembangkan oleh PT Buana Cipta Propertindo (Cipta Group Batam). Untuk memastikan masa berlaku UWTO serta memeriksa dokumen perizinan (PBG/IMB) dan sertifikat per kavling secara langsung sebelum transaksi, silakan minta salinan dokumen terverifikasi melalui Frans Rumah Batam (WA 0823-9105-9216) atau kantor pengembang."
     },
     {
       q: "Bagaimana cara melakukan survei lokasi dan booking unit?",
-      a: "Anda dapat langsung menghubungi Frans Rumah Batam melalui WhatsApp di 0823-9105-9216 untuk mendapatkan jadwal pendampingan survei langsung ke lokasi Kabil dan pemilihan nomor blok terbaik secara gratis."
+      a: "Hubungi Frans Rumah Batam, konsultan properti, melalui WhatsApp di 0823-9105-9216 untuk menjadwalkan survei langsung ke lokasi Kabil (Kec. Nongsa, Batam) dan mengecek ketersediaan blok unit. Tersedia pula opsi pembayaran Cash Keras selain Cash Bertahap 60x bunga 0%."
     }
   ]
 };

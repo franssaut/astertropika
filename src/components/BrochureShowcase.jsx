@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { projectData } from '../data/projectData';
+import Icon from './Icon';
 
 export default function BrochureShowcase({ onOpenModal }) {
   const [activeTab, setActiveTab] = useState(0);
@@ -13,14 +14,14 @@ export default function BrochureShowcase({ onOpenModal }) {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-10 sm:mb-14">
           <div className="space-y-2">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container text-xs font-bold uppercase tracking-wider">
-              <span className="material-symbols-outlined text-[16px]">menu_book</span>
-              Dokumen Resmi & Brosur
+              <Icon name="menu_book" className="w-4 h-4" />
+              Galeri Brosur Aster Tropika
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-primary tracking-tight">
-              Galeri Brosur Asli Aster Tropika
+              Galeri Visual & Brosur Aster Tropika
             </h2>
             <p className="text-xs sm:text-base text-on-surface-variant max-w-2xl">
-              Lihat langsung lembar visual resmi Cipta Group, mulai dari fasad artistik, siteplan perumahan, denah tata letak, hingga spesifikasi material SNI.
+              Lihat lembar visual Aster Tropika at Kabil dari Cipta Group, mulai dari fasad modern tropis, siteplan perumahan, denah tata letak, hingga spesifikasi material bangunan.
             </p>
           </div>
 
@@ -31,9 +32,7 @@ export default function BrochureShowcase({ onOpenModal }) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-primary hover:bg-primary-container text-on-primary text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all"
             >
-              <span className="material-symbols-outlined text-[18px] text-tertiary-fixed">
-                download
-              </span>
+              <Icon name="download" className="w-[18px] h-[18px] text-tertiary-fixed" />
               <span>Minta PDF Brosur via WA</span>
             </a>
           </div>
@@ -43,6 +42,7 @@ export default function BrochureShowcase({ onOpenModal }) {
         <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar">
           {projectData.brochureScreens.map((screen, idx) => (
             <button
+              type="button"
               key={screen.id}
               onClick={() => setActiveTab(idx)}
               className={`shrink-0 px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all flex items-center gap-2 ${
@@ -70,8 +70,10 @@ export default function BrochureShowcase({ onOpenModal }) {
               >
                 <div className="aspect-[4/3] sm:aspect-[16/10] w-full flex items-center justify-center bg-black/5">
                   <img
-                    src={activeScreen.image}
-                    alt={`${activeScreen.title} - Brosur Resmi Aster Tropika Kabil Batam Cipta Group`}
+                    src={activeScreen.previewImage}
+                    alt={activeScreen.caption}
+                    width="800"
+                    height="1072"
                     loading="lazy"
                     decoding="async"
                     className="max-h-full max-w-full object-contain transition-transform duration-500 group-hover:scale-103"
@@ -81,9 +83,7 @@ export default function BrochureShowcase({ onOpenModal }) {
                 {/* Hover overlay hint */}
                 <div className="absolute inset-0 bg-primary/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <div className="bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-xl text-primary font-bold text-xs sm:text-sm shadow-xl flex items-center gap-2 transform translate-y-2 group-hover:translate-y-0 transition-transform">
-                    <span className="material-symbols-outlined text-[20px] text-secondary">
-                      zoom_in
-                    </span>
+                    <Icon name="zoom_in" className="w-5 h-5 text-secondary" />
                     <span>Klik untuk Perbesar Resolusi Penuh</span>
                   </div>
                 </div>
@@ -93,13 +93,16 @@ export default function BrochureShowcase({ onOpenModal }) {
                   Halaman {activeTab + 1} dari 5
                 </div>
               </div>
+              <p className="text-xs text-on-surface-variant mt-2.5 text-center sm:text-left font-medium">
+                {activeScreen.caption}
+              </p>
             </div>
 
             {/* Screen Info & Context */}
             <div className="lg:col-span-5 space-y-5">
               <div>
                 <span className="text-xs uppercase tracking-wider text-secondary font-bold">
-                  Screen ID: {activeScreen.stitchId}
+                  {activeScreen.category}
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold text-primary mt-1">
                   {activeScreen.title}
@@ -114,41 +117,38 @@ export default function BrochureShowcase({ onOpenModal }) {
               </p>
 
               <div className="p-4 rounded-2xl bg-surface-container-low space-y-2">
-                <div className="flex items-center justify-between text-xs text-on-surface-variant">
-                  <span>Nama File Asli:</span>
-                  <span className="font-mono text-primary font-medium text-[11px] truncate max-w-[200px]">
-                    {activeScreen.originalName}
+                <div className="flex items-center justify-between text-xs text-on-surface-variant gap-2">
+                  <span>Keterangan:</span>
+                  <span className="font-medium text-primary text-right">
+                    {activeScreen.caption}
                   </span>
                 </div>
-                <div className="flex items-center justify-between text-xs text-on-surface-variant">
-                  <span>Developer:</span>
-                  <span className="font-semibold text-primary">{projectData.developer.name}</span>
+                <div className="flex items-center justify-between text-xs text-on-surface-variant gap-2">
+                  <span>Pengembang:</span>
+                  <span className="font-semibold text-primary text-right">{projectData.developer.name}</span>
                 </div>
-                <div className="flex items-center justify-between text-xs text-on-surface-variant">
-                  <span>Konsultan Resmi:</span>
-                  <span className="font-semibold text-secondary">{projectData.marketing.name}</span>
+                <div className="flex items-center justify-between text-xs text-on-surface-variant gap-2">
+                  <span>Dipasarkan oleh:</span>
+                  <span className="font-semibold text-secondary text-right">{projectData.marketing.name}</span>
                 </div>
               </div>
 
               <div className="flex flex-col sm:flex-row items-stretch gap-3 pt-2">
                 <button
+                  type="button"
                   onClick={() => onOpenModal && onOpenModal(activeTab)}
                   className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-primary-container px-5 py-3 rounded-xl font-bold text-xs sm:text-sm transition-all"
                 >
-                  <span className="material-symbols-outlined text-[18px] text-secondary-fixed">
-                    fullscreen
-                  </span>
+                  <Icon name="fullscreen" className="w-[18px] h-[18px] text-secondary-fixed" />
                   <span>Buka Gambar Penuh</span>
                 </button>
 
                 <a
                   href={activeScreen.image}
-                  download={activeScreen.originalName}
+                  download={activeScreen.downloadName}
                   className="inline-flex items-center justify-center gap-2 bg-surface-container hover:bg-surface-container-high text-primary px-5 py-3 rounded-xl font-semibold text-xs sm:text-sm transition-colors"
                 >
-                  <span className="material-symbols-outlined text-[18px]">
-                    file_download
-                  </span>
+                  <Icon name="file_download" className="w-[18px] h-[18px]" />
                   <span>Simpan Gambar</span>
                 </a>
               </div>
@@ -159,19 +159,24 @@ export default function BrochureShowcase({ onOpenModal }) {
         {/* Thumbnail Strip */}
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 mt-6">
           {projectData.brochureScreens.map((screen, idx) => (
-            <div
+            <button
+              type="button"
               key={screen.id}
               onClick={() => setActiveTab(idx)}
-              className={`cursor-pointer rounded-xl overflow-hidden p-1.5 transition-all bg-surface-container-lowest border-2 ${
+              className={`cursor-pointer rounded-xl overflow-hidden p-1.5 transition-all bg-surface-container-lowest border-2 text-left ${
                 activeTab === idx
                   ? 'border-secondary shadow-md scale-102 ring-2 ring-secondary/20'
-                  : 'border-transparent hover:border-outline-variant/60 opacity-70 hover:opacity-100'
+                  : 'border-transparent hover:border-outline-variant/60 opacity-75 hover:opacity-100'
               }`}
             >
               <div className="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low flex items-center justify-center">
                 <img
-                  src={screen.image}
-                  alt={screen.title}
+                  src={screen.thumbImage}
+                  alt={screen.caption}
+                  width="300"
+                  height="402"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -180,7 +185,7 @@ export default function BrochureShowcase({ onOpenModal }) {
                   {screen.category}
                 </div>
               </div>
-            </div>
+            </button>
           ))}
         </div>
       </div>
