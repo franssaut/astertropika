@@ -183,7 +183,7 @@ export default function ContactForm() {
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-xl bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-primary text-xs sm:text-sm border border-outline-variant/30"
                     >
-                      <option value="Tipe 30/60">Tipe 30/60 (Rp295 Jt • Cicilan Rp4.883.333/bln)</option>
+                      <option value="Tipe 30/60">Tipe 30/60 (Rp295 Jt • Cicilan Rp4.866.667/bln)</option>
                       <option value="Tipe 36+/72">Tipe 36+/72 (Rp485 Jt • Cicilan Rp8.033.333/bln)</option>
                       <option value="Belum Pasti (Ingin Konsultasi Dahulu)">
                         Belum Pasti (Konsultasi Dulu)

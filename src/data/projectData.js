@@ -54,13 +54,13 @@ export const projectData = {
       spec: "LB 30 m² / LT 60 m² (6x10 m)",
       price: 295000000,
       priceFormatted: "Rp295.000.000",
-      booking: 2000000,
-      bookingFormatted: "Rp2.000.000",
-      remaining: 293000000,
-      remainingFormatted: "Rp293.000.000",
+      booking: 3000000,
+      bookingFormatted: "Rp3.000.000",
+      remaining: 292000000,
+      remainingFormatted: "Rp292.000.000",
       tenor: "60x (5 Tahun)",
-      monthly: 4883333,
-      monthlyFormatted: "Rp4.883.333/bulan",
+      monthly: 4866667,
+      monthlyFormatted: "Rp4.866.667/bulan",
       interest: "0%",
       requirement: "Cukup KTP",
       pageUrl: "/tipe-30-60/"
@@ -158,9 +158,9 @@ export const projectData = {
       badgeColor: "bg-tertiary-container text-tertiary-fixed",
       priceEstimated: 295000000,
       priceFormatted: "Rp295.000.000",
-      bookingFormatted: "Rp2.000.000",
-      remainingFormatted: "Rp293.000.000",
-      installmentFormatted: "Rp4.883.333/bulan",
+      bookingFormatted: "Rp3.000.000",
+      remainingFormatted: "Rp292.000.000",
+      installmentFormatted: "Rp4.866.667/bulan",
       installmentNote: "Cash Bertahap 60x Bunga 0% • Cukup KTP",
       lb: 30,
       lt: 60,
@@ -388,7 +388,7 @@ export const projectData = {
     {
       title: "Tipe 30/60",
       href: "/tipe-30-60/",
-      desc: "Rp295 Jt • Booking Rp2 Jt • Cicilan Rp4.883.333/bln"
+      desc: "Rp295 Jt • Booking Rp3 Jt • Cicilan Rp4.866.667/bln"
     },
     {
       title: "Tipe 36+/72",
@@ -409,7 +409,7 @@ export const projectData = {
   faqs: [
     {
       q: "Berapa booking fee dan cicilan per bulan di Aster Tropika at Kabil?",
-      a: "Tipe 30/60 seharga Rp295.000.000: booking Rp2.000.000, sisa Rp293.000.000, cash bertahap 60x sebesar Rp4.883.333/bulan (bunga 0%, syarat cukup KTP). Tipe 36+/72 (sudah ada dapur) seharga Rp485.000.000: booking Rp3.000.000, sisa Rp482.000.000, cash bertahap 60x sebesar Rp8.033.333/bulan (bunga 0%, syarat cukup KTP)."
+      a: "Tipe 30/60 seharga Rp295.000.000: booking Rp3.000.000, sisa Rp292.000.000, cash bertahap 60x sebesar Rp4.866.667/bulan (bunga 0%, syarat cukup KTP). Tipe 36+/72 (sudah ada dapur) seharga Rp485.000.000: booking Rp3.000.000, sisa Rp482.000.000, cash bertahap 60x sebesar Rp8.033.333/bulan (bunga 0%, syarat cukup KTP)."
     },
     {
       q: "Bagaimana sistem pembayaran Cash Bertahap 60x tanpa bunga?",

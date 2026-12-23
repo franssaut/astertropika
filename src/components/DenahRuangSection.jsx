@@ -13,9 +13,9 @@ export default function DenahRuangSection({ onOpenImage }) {
       image: '/images/denah-tipe-30.webp',
       mdImage: '/images/denah-tipe-30-md.webp',
       price: 'Rp295.000.000',
-      booking: 'Rp2.000.000',
-      remaining: 'Rp293.000.000',
-      installment: 'Rp4.883.333/bulan',
+      booking: 'Rp3.000.000',
+      remaining: 'Rp292.000.000',
+      installment: 'Rp4.866.667/bulan',
       pageUrl: '/tipe-30-60/',
       code: 'Tipe 30/60',
       kitchenNotice: 'Sisa pekarangan belakang dapat dimanfaatkan untuk penambahan dapur sesuai kebutuhan.',
@@ -28,8 +28,8 @@ export default function DenahRuangSection({ onOpenImage }) {
         { name: 'Taman Depan & Belakang', desc: 'Area Hijau & Sisa Lahan', icon: 'yard' }
       ],
       highlights: [
-        'Booking Rp2.000.000',
-        'Cicilan 60x Rp4.883.333/bln',
+        'Booking Rp3.000.000',
+        'Cicilan 60x Rp4.866.667/bln',
         'Bunga 0% • Cukup KTP',
         '2 Kamar Tidur',
         '1 Carport Mobil'

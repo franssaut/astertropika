@@ -74,7 +74,7 @@ export default function Hero({ onOpenBrochure }) {
                 TIPE 30/60 (Rp295 Jt) • TIPE 36+/72 (Rp485 Jt)
               </span>
               <span className="px-3 py-1 rounded-lg bg-tertiary-container text-tertiary-fixed text-xs font-extrabold tracking-wide">
-                BOOKING MULAI Rp2 JUTA
+                BOOKING Rp3 JUTA
               </span>
             </div>
 
@@ -90,7 +90,7 @@ export default function Hero({ onOpenBrochure }) {
             </p>
 
             <p className="text-base sm:text-lg text-inverse-primary/95 max-w-2xl leading-relaxed">
-              Hunian modern tropis di Kabil, Batam dengan skema <strong>Cash Bertahap 60x Bunga 0%</strong> langsung ke pengembang, <strong>tanpa proses bank, syarat cukup KTP</strong>. Tipe 30/60 booking <strong>Rp2.000.000</strong> cicilan <strong>Rp4.883.333/bulan</strong>; Tipe 36+/72 booking <strong>Rp3.000.000</strong> cicilan <strong>Rp8.033.333/bulan</strong>.
+              Hunian modern tropis di Kabil, Batam dengan skema <strong>Cash Bertahap 60x Bunga 0%</strong> langsung ke pengembang, <strong>tanpa proses bank, syarat cukup KTP</strong>. Tipe 30/60 booking <strong>Rp3.000.000</strong> cicilan <strong>Rp4.866.667/bulan</strong>; Tipe 36+/72 booking <strong>Rp3.000.000</strong> cicilan <strong>Rp8.033.333/bulan</strong>.
             </p>
 
             {/* Quick Pricing Cards in Hero */}
@@ -104,10 +104,10 @@ export default function Hero({ onOpenBrochure }) {
                   <span>Rp295.000.000</span>
                 </div>
                 <div className="text-sm font-extrabold text-white mt-1">
-                  Cicilan Rp4.883.333/bln
+                  Cicilan Rp4.866.667/bln
                 </div>
                 <div className="text-[11px] text-inverse-primary/90 mt-0.5">
-                  Booking Rp2.000.000 • Sisa Rp293.000.000 (60x, 0%)
+                  Booking Rp3.000.000 • Sisa Rp292.000.000 (60x, 0%)
                 </div>
               </a>
 

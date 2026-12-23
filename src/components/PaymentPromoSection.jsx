@@ -213,7 +213,7 @@ export default function PaymentPromoSection() {
                   </span>
                   <div>
                     <span className="text-xs font-bold text-primary block">Booking & Perjanjian</span>
-                    <span className="text-[11px] text-on-surface-variant">Booking Rp2 Jt / Rp3 Jt & tanda tangan SPK</span>
+                    <span className="text-[11px] text-on-surface-variant">Booking Rp3 Jt & tanda tangan SPK</span>
                   </div>
                 </div>
 
@@ -223,7 +223,7 @@ export default function PaymentPromoSection() {
                   </span>
                   <div>
                     <span className="text-xs font-bold text-primary block">Cicil 60x (Bunga 0%)</span>
-                    <span className="text-[11px] text-on-surface-variant">Rp4.883.333 atau Rp8.033.333/bulan</span>
+                    <span className="text-[11px] text-on-surface-variant">Rp4.866.667 atau Rp8.033.333/bulan</span>
                   </div>
                 </div>
               </div>
